@@ -1,196 +1,91 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kardashev Ascension - Support</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0f0f23 100%);
-            color: #E0E0E0;
-            line-height: 1.7;
-            min-height: 100vh;
-        }
-        .hero {
-            padding: 60px 20px 40px;
-            text-align: center;
-            border-bottom: 1px solid rgba(0, 229, 255, 0.15);
-        }
-        .hero .logo { font-size: 64px; margin-bottom: 16px; }
-        .hero h1 {
-            font-size: 2.2em;
-            color: #00e5ff;
-            letter-spacing: 3px;
-            margin-bottom: 8px;
-        }
-        .hero .subtitle {
-            color: #bb86fc;
-            font-size: 1.1em;
-            letter-spacing: 1px;
-        }
-        .container {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 40px 20px 80px;
-        }
-        .card {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 16px;
-            padding: 32px;
-            margin-bottom: 24px;
-        }
-        .card h2 {
-            color: #00e5ff;
-            font-size: 1.3em;
-            margin-bottom: 16px;
-            letter-spacing: 0.5px;
-        }
-        .card p, .card li {
-            color: #C0C0C0;
-            margin-bottom: 12px;
-        }
-        .card ul { padding-left: 20px; }
-        .card li { margin-bottom: 8px; }
-        a { color: #bb86fc; text-decoration: none; }
-        a:hover { text-decoration: underline; color: #d4a8ff; }
-        .contact-btn {
-            display: inline-block;
-            background: rgba(0, 229, 255, 0.2);
-            color: #00e5ff;
-            font-weight: 700;
-            padding: 14px 32px;
-            border-radius: 12px;
-            font-size: 1.05em;
-            letter-spacing: 0.5px;
-            border: 1px solid rgba(0, 229, 255, 0.3);
-            transition: all 0.3s;
-        }
-        .contact-btn:hover {
-            background: rgba(0, 229, 255, 0.3);
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(0, 229, 255, 0.15);
-            text-decoration: none;
-        }
-        .faq-item {
-            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-            padding: 16px 0;
-        }
-        .faq-item:last-child { border-bottom: none; }
-        .faq-item strong {
-            color: #FFFFFF;
-            display: block;
-            margin-bottom: 6px;
-        }
-        .version {
-            text-align: center;
-            color: #555;
-            font-size: 0.85em;
-            margin-top: 40px;
-        }
-        .badge {
-            display: inline-block;
-            background: rgba(0, 229, 255, 0.12);
-            color: #00e5ff;
-            padding: 3px 10px;
-            border-radius: 6px;
-            font-size: 0.85em;
-            margin-right: 6px;
-        }
-        .back-link {
-            display: inline-block;
-            margin-bottom: 20px;
-            color: #bb86fc;
-            font-size: 0.95em;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player support | Ascendant Epochs</title>
+<style>
+:root { color-scheme: dark; --line: #324861; --soft: #b9cbe0; --sky: #8beaff; --gold: #ffca78 }
+* { box-sizing: border-box }
+body { margin: 0; background: radial-gradient(ellipse 80% 440px at 75% 0, #112c46, transparent), #061121; color: #e4edf9; font: 17px/1.65 system-ui, sans-serif; overflow-wrap: anywhere }
+main { margin: auto; max-width: 790px; padding: clamp(20px,5vw,52px) clamp(19px,5vw,36px) 55px }
+header { border-bottom: 1px solid var(--line); padding-bottom: 22px; margin-bottom: 1.4em }
+.brand { display: inline-flex; align-items: center; gap: .65em; font-weight: 700; text-decoration: none; letter-spacing: .01em }
+.brand svg { flex: none; width: 36px; height: 36px }
+h1,h2,h3 { color: #fff; line-height: 1.2; text-wrap: balance }
+h1 { font-size: clamp(2rem,6vw,3.2rem); letter-spacing: -.04em; margin: .65em 0 .25em }
+h2 { margin: 1.65em 0 .5em; font-size: 1.36rem; letter-spacing: -.018em }
+h3 { font-size: 1.09rem; margin: 1.45em 0 .4em }
+p { margin: .55em 0 1em }
+a { color: var(--sky); text-underline-offset: 3px }
+a:hover { color: #fff }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px }
+aside { background: #112640; border-left: 4px solid var(--gold); padding: 1em 1.2em; margin: 1.6em 0 }
+aside > strong { color: var(--gold) }
+aside p:last-child { margin-bottom: 0 }
+footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--line) }
+small,footer { color: var(--soft); font-size: .92rem }
+nav { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem }
+nav a { padding: .45em 0 }
+ol,ul { padding-left: 1.4em }
+li { margin: .6rem 0 }
+li::marker { color: var(--gold) }
+:target { scroll-margin-top: 1.25rem }
+@media print {
+:root { color-scheme: light; --line: #bbb; --soft: #444; --sky: #065269; --gold: #814900 }
+body,aside { background: white; color: #111; font-size: 11pt }
+h1,h2,h3 { color: #111; break-after: avoid }
+aside,li,p { break-inside: avoid }
+nav { display: none }
+}
+</style>
 </head>
 <body>
-    <div class="hero">
-        <div class="logo">🌌</div>
-        <h1>KARDASHEV ASCENSION</h1>
-        <p class="subtitle">Support & Help Center</p>
-    </div>
-
-    <div class="container">
-        <a href="index.html" class="back-link">&larr; Back to Home</a>
-
-        <div class="card" style="text-align: center;">
-            <h2>Need Help?</h2>
-            <p>We're here to assist you with any questions, issues, or feedback about Kardashev Ascension.</p>
-            <br>
-            <a href="mailto:quantumascentlabs@gmail.com" class="contact-btn">Contact Support</a>
-            <p style="margin-top: 16px; font-size: 0.9em; color: #888;">quantumascentlabs@gmail.com</p>
-        </div>
-
-        <div class="card">
-            <h2>Frequently Asked Questions</h2>
-
-            <div class="faq-item">
-                <strong>How do I save my progress?</strong>
-                <p>Your progress is automatically saved locally. For cloud backup, sign in with Google or Apple in Settings to sync across devices.</p>
-            </div>
-
-            <div class="faq-item">
-                <strong>I lost my progress. Can it be recovered?</strong>
-                <p>If you had cloud save enabled (Google/Apple sign-in), simply sign in on your new device to restore. If you only had local saves, unfortunately progress cannot be recovered after an uninstall.</p>
-            </div>
-
-            <div class="faq-item">
-                <strong>How do offline earnings work?</strong>
-                <p>Your civilization continues producing energy while you're away, up to a maximum offline duration. Return to the game to collect your accumulated earnings. Cosmic Members enjoy extended offline hours.</p>
-            </div>
-
-            <div class="faq-item">
-                <strong>What is Dark Matter used for?</strong>
-                <p>Dark Matter is a premium currency earned through prestige resets, daily rewards, challenges, and optional purchases. Use it to buy permanent upgrades, unlock Architects, and accelerate research.</p>
-            </div>
-
-            <div class="faq-item">
-                <strong>How does the Prestige system work?</strong>
-                <p>Once you reach certain Kardashev milestones, you can Prestige to reset your energy and generators in exchange for Dark Matter and permanent production bonuses. Each prestige makes your next run faster.</p>
-            </div>
-
-            <div class="faq-item">
-                <strong>I made a purchase but didn't receive my items.</strong>
-                <p>First, try restarting the app. If items still haven't appeared, go to Settings and tap "Restore Purchases." If the issue persists, contact us at the email above with your purchase receipt.</p>
-            </div>
-
-            <div class="faq-item">
-                <strong>How do I cancel my Cosmic Membership subscription?</strong>
-                <p><strong>iOS:</strong> Settings &gt; Apple ID &gt; Subscriptions &gt; Kardashev Ascension &gt; Cancel<br>
-                <strong>Android:</strong> Google Play Store &gt; Subscriptions &gt; Kardashev Ascension &gt; Cancel</p>
-            </div>
-
-            <div class="faq-item">
-                <strong>The game is running slowly or crashing.</strong>
-                <p>Try closing other apps, restarting your device, or reinstalling the game (make sure cloud save is enabled first). Kardashev Ascension works best on devices running iOS 14+ or Android 8+.</p>
-            </div>
-        </div>
-
-        <div class="card">
-            <h2>About the Game</h2>
-            <p>Kardashev Ascension is an idle civilization game based on the Kardashev Scale — the scientific framework for measuring a civilization's technological advancement by its energy consumption.</p>
-            <br>
-            <p>Ascend through 5 cosmic eras:</p>
-            <ul>
-                <li><span class="badge">Era I</span> Planetary — Harness your homeworld's energy</li>
-                <li><span class="badge">Era II</span> Stellar — Build Dyson Spheres around your star</li>
-                <li><span class="badge">Era III</span> Galactic — Harvest black holes and quasars</li>
-                <li><span class="badge">Era IV</span> Universal — Manipulate spacetime and entropy</li>
-                <li><span class="badge">Era V</span> Multiversal — Transcend reality itself</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h2>Links</h2>
-            <p><a href="privacy-policy.html">Privacy Policy</a></p>
-            <p><a href="terms-of-service.html">Terms of Service</a></p>
-        </div>
-
-        <p class="version">Kardashev Ascension v1.0.172 &copy; 2026 Quantum Ascent Labs</p>
-    </div>
+<main>
+<header>
+<a class="brand" href="index.html"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="none">
+<circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.7"/>
+<ellipse cx="20" cy="20" rx="20" ry="6" transform="rotate(-34 20 20)" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="31" cy="7" r="3.2" fill="#ffca78"/></svg>Ascendant Epochs</a>
+<h1>Player support</h1>
+<small>Quantum Ascent Labs · Updated 29 December 2026</small>
+</header>
+<p>Need help with Ascendant Epochs? Email <a href="mailto:quantumascentlabs@gmail.com">quantumascentlabs@gmail.com</a> with your device, operating system, the version shown in <strong>Settings → Version</strong> and what happened. Earlier releases and store receipts may say Kardashev Ascension.</p>
+<nav aria-label="Help topics"><a href="#saves">Cloud Save</a><a href="#purchases">Purchases</a><a href="#membership">Cancel membership</a><a href="account-deletion.html">Account deletion</a></nav>
+<aside><strong>Missing progress?</strong><p>Keep the original device and its save if you can. Avoid reinstalling, clearing app data or backing up an empty game over a good save. Signing in alone does not restore progress.</p></aside>
+<h2 id="saves">Back up or move your game</h2>
+<p>Your game saves locally. Guest statistics can appear online even if you have never backed up your campaign. A leaderboard entry cannot restore a save.</p>
+<ol>
+<li>On the original device, collect outstanding offline rewards and finish pending purchases. Open <strong>Settings → Cloud Save</strong>. Link Google or, on iOS, Apple if available. If you see a warning about guest purchases, contact support before switching accounts.</li>
+<li>Open <strong>Compare saves</strong>. Check the era, play time and resources. Choose <strong>Back up device</strong> only if the device has the progress you want to keep. This replaces the previous cloud backup. Wait for success and check the backup before changing devices.</li>
+<li>On the other device, use the same sign-in method and account. In <strong>Compare saves</strong>, check the cloud copy, then choose <strong>Restore cloud</strong> and confirm. This replaces local progress. Balances do not combine.</li>
+</ol>
+<p>If you restored the wrong save, check <strong>Settings → Cloud Save → Undo last restore</strong>. It only works when a compatible previous save is available. Undo replaces progress made since the restore and leaves the cloud copy unchanged.</p>
+<p>Older backups can be incomplete. If your controls differ or the backup looks wrong, stop and email support. Include your display name and, if available, the ID from <strong>Settings → Copy Player UID</strong>. Recovery may be impossible if the only copy was on a lost or erased device.</p>
+<h2 id="purchases">A purchase is missing</h2>
+<p>Check the receipt and make sure you are using the store account that paid. Reopen the game while online. Use <strong>Settings → Restore Purchases</strong> for eligible non-consumable items and active subscriptions. This is separate from restoring a campaign.</p>
+<p>Restore Purchases does not reissue consumables such as Dark Matter packs. If an item did not arrive, email the store name, item, date and order reference to support before buying it again. Never send passwords, one-time codes, purchase tokens or card details.</p>
+<p>For a refund, see <a href="https://support.apple.com/en-au/118223">Apple refund requests</a> or <a href="https://support.google.com/googleplay/answer/2479637">Google Play refunds</a>. You can also contact us directly. Your rights under Australian Consumer Law and other applicable laws still apply. See <a href="terms-of-service.html#rights">consumer rights and remedies</a>.</p>
+<h2 id="membership">Cancel Cosmic Membership</h2>
+<p>Use the store account that bought the monthly subscription. Check the renewal date and cancel before the store processes the next charge.</p>
+<ul>
+<li><strong>Apple</strong> — Open Settings on your device, tap your name, then Subscriptions. Select the game and tap Cancel Subscription. See <a href="https://support.apple.com/en-au/118428">Apple subscriptions</a>.</li>
+<li><strong>Google Play</strong> — Open <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>, select the game, then choose Cancel subscription. On the web, you may need to select Manage first. Follow the prompts to confirm. See <a href="https://support.google.com/googleplay/answer/7018481">Google’s cancellation guide</a>.</li>
+</ul>
+<p>If you cannot find the game, check the store and account on the receipt. Uninstalling the game or deleting your game account does not cancel billing. Cancelling renewal does not itself request a refund.</p>
+<h2>Delete an account or change privacy choices</h2>
+<p><a href="account-deletion.html">Request account or data deletion</a> even if you played as a guest or no longer have the app. Reset Progress, signing out and uninstalling leave online records in place. For ad controls, look for <strong>Ad privacy choices</strong> in Settings where available. Read the <a href="privacy-policy.html">privacy policy</a> for access and correction options.</p>
+<h2>Gameplay and troubleshooting</h2>
+<h3>How do offline earnings work?</h3>
+<p>When you return, collect the energy earned while away. The game caps offline earnings. Cosmic Membership extends the time you can earn them.</p>
+<h3>What happens when I prestige?</h3>
+<p>Prestige restarts part of your campaign in exchange for lasting bonuses. Check the reward preview before confirming. Dark Matter is an in-game currency you can earn through play or buy in the store.</p>
+<h3>What if the game freezes or closes?</h3>
+<p>Close and reopen the game, restart your device and check the store for updates. If the problem repeats, tell us which screen you were on and what you tapped. Crop personal details from screenshots.</p>
+<footer>
+<nav aria-label="Other pages"><a href="index.html">Home</a><a href="account-deletion.html">Account deletion</a><a href="privacy-policy.html">Privacy policy</a><a href="terms-of-service.html">Terms of service</a></nav>
+<p>© 2026 Quantum Ascent Labs</p>
+</footer>
+</main>
 </body>
 </html>

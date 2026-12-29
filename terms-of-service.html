@@ -1,305 +1,95 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - Kardashev Ascension</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            line-height: 1.7;
-            color: #e0e0e0;
-            background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #0f0f23 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 16px;
-            padding: 40px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-        }
-        
-        .header {
-            text-align: center;
-            margin-bottom: 40px;
-            padding-bottom: 30px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        
-        .logo {
-            font-size: 48px;
-            margin-bottom: 10px;
-        }
-        
-        h1 {
-            color: #00e5ff;
-            font-size: 2.2em;
-            margin-bottom: 10px;
-            text-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
-        }
-        
-        .app-name {
-            color: #bb86fc;
-            font-size: 1.1em;
-            font-weight: 500;
-        }
-        
-        .last-updated {
-            color: #888;
-            font-size: 0.9em;
-            margin-top: 15px;
-        }
-        
-        h2 {
-            color: #00e5ff;
-            font-size: 1.4em;
-            margin-top: 35px;
-            margin-bottom: 15px;
-            padding-bottom: 8px;
-            border-bottom: 2px solid rgba(0, 229, 255, 0.3);
-        }
-        
-        h3 {
-            color: #bb86fc;
-            font-size: 1.1em;
-            margin-top: 20px;
-            margin-bottom: 10px;
-        }
-        
-        p {
-            margin-bottom: 15px;
-            color: #c0c0c0;
-        }
-        
-        ul {
-            margin: 15px 0;
-            padding-left: 25px;
-        }
-        
-        li {
-            margin-bottom: 10px;
-            color: #b0b0b0;
-        }
-        
-        li strong {
-            color: #e0e0e0;
-        }
-        
-        .highlight-box {
-            background: rgba(0, 229, 255, 0.1);
-            border-left: 4px solid #00e5ff;
-            padding: 15px 20px;
-            margin: 20px 0;
-            border-radius: 0 8px 8px 0;
-        }
-        
-        .highlight-box p {
-            margin: 0;
-            color: #e0e0e0;
-        }
-        
-        .warning-box {
-            background: rgba(255, 193, 7, 0.1);
-            border-left: 4px solid #ffc107;
-            padding: 15px 20px;
-            margin: 20px 0;
-            border-radius: 0 8px 8px 0;
-        }
-        
-        .contact-section {
-            background: rgba(187, 134, 252, 0.1);
-            border-radius: 12px;
-            padding: 25px;
-            margin-top: 40px;
-            text-align: center;
-        }
-        
-        .contact-section h2 {
-            border-bottom: none;
-            margin-top: 0;
-        }
-        
-        a {
-            color: #00e5ff;
-            text-decoration: none;
-        }
-        
-        a:hover {
-            text-decoration: underline;
-        }
-        
-        .footer {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            color: #666;
-            font-size: 0.85em;
-        }
-        
-        @media (max-width: 600px) {
-            .container {
-                padding: 25px 20px;
-            }
-            
-            h1 {
-                font-size: 1.8em;
-            }
-            
-            h2 {
-                font-size: 1.2em;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of service | Ascendant Epochs</title>
+<style>
+:root { color-scheme: dark; --line: #324861; --soft: #b9cbe0; --sky: #8beaff; --gold: #ffca78 }
+* { box-sizing: border-box }
+body { margin: 0; background: radial-gradient(ellipse 80% 440px at 75% 0, #112c46, transparent), #061121; color: #e4edf9; font: 17px/1.65 system-ui, sans-serif; overflow-wrap: anywhere }
+main { margin: auto; max-width: 790px; padding: clamp(20px,5vw,52px) clamp(19px,5vw,36px) 55px }
+header { border-bottom: 1px solid var(--line); padding-bottom: 22px; margin-bottom: 1.4em }
+.brand { display: inline-flex; align-items: center; gap: .65em; font-weight: 700; text-decoration: none; letter-spacing: .01em }
+.brand svg { flex: none; width: 36px; height: 36px }
+h1,h2,h3 { color: #fff; line-height: 1.2; text-wrap: balance }
+h1 { font-size: clamp(2rem,6vw,3.2rem); letter-spacing: -.04em; margin: .65em 0 .25em }
+h2 { margin: 1.65em 0 .5em; font-size: 1.36rem; letter-spacing: -.018em }
+h3 { font-size: 1.09rem; margin: 1.45em 0 .4em }
+p { margin: .55em 0 1em }
+a { color: var(--sky); text-underline-offset: 3px }
+a:hover { color: #fff }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px }
+aside { background: #112640; border-left: 4px solid var(--gold); padding: 1em 1.2em; margin: 1.6em 0 }
+aside > strong { color: var(--gold) }
+aside p:last-child { margin-bottom: 0 }
+footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--line) }
+small,footer { color: var(--soft); font-size: .92rem }
+nav { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem }
+nav a { padding: .45em 0 }
+ol,ul { padding-left: 1.4em }
+li { margin: .6rem 0 }
+li::marker { color: var(--gold) }
+:target { scroll-margin-top: 1.25rem }
+@media print {
+:root { color-scheme: light; --line: #bbb; --soft: #444; --sky: #065269; --gold: #814900 }
+body,aside { background: white; color: #111; font-size: 11pt }
+h1,h2,h3 { color: #111; break-after: avoid }
+aside,li,p { break-inside: avoid }
+nav { display: none }
+}
+</style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <div class="logo">🌌</div>
-            <h1>Terms of Service</h1>
-            <div class="app-name">Kardashev Ascension</div>
-            <div class="last-updated">Last Updated: January 17, 2025</div>
-        </div>
-
-        <h2>1. Acceptance of Terms</h2>
-        <p>By downloading, installing, or playing Kardashev Ascension ("the Game"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the Game.</p>
-        
-        <div class="highlight-box">
-            <p><strong>Summary:</strong> By playing Kardashev Ascension, you agree to follow these rules. The game is for entertainment purposes and includes optional in-app purchases.</p>
-        </div>
-
-        <h2>2. Description of Service</h2>
-        <p>Kardashev Ascension is a free-to-play idle/incremental game where players build a cosmic civilization progressing through the Kardashev Scale. The Game includes:</p>
-        <ul>
-            <li>Free core gameplay with no mandatory purchases</li>
-            <li>Optional in-app purchases for virtual currency and items</li>
-            <li>Optional rewarded video advertisements for in-game bonuses</li>
-            <li>Local save data stored on your device</li>
-        </ul>
-
-        <h2>3. User Eligibility</h2>
-        <p>You must be at least 13 years old to use the Game. If you are under 18, you represent that your parent or legal guardian has reviewed and agreed to these Terms. Parents/guardians are responsible for monitoring their children's use of the Game and any purchases made.</p>
-
-        <h2>4. User Account and Data</h2>
-        <h3>4.1 Game Progress</h3>
-        <p>Your game progress is stored locally on your device. You are responsible for maintaining backups of your device. We are not responsible for lost game progress due to device issues, app uninstallation, or data clearing.</p>
-        
-        <h3>4.2 No User Accounts</h3>
-        <p>The Game does not currently require or support user account creation. Future updates may include optional cloud save functionality.</p>
-
-        <h2>5. In-App Purchases</h2>
-        <h3>5.1 Virtual Items</h3>
-        <p>The Game offers optional in-app purchases for virtual currency ("Dark Matter") and virtual items. These purchases:</p>
-        <ul>
-            <li>Are entirely optional and not required to enjoy the Game</li>
-            <li>Provide no real-world value and cannot be exchanged for real money</li>
-            <li>Are non-transferable between devices unless cloud save is enabled</li>
-            <li>May be subject to balance changes in future updates</li>
-        </ul>
-        
-        <h3>5.2 Subscriptions</h3>
-        <p>The "Cosmic Membership" subscription provides ongoing benefits for a monthly fee. Subscriptions:</p>
-        <ul>
-            <li>Automatically renew unless cancelled before the renewal date</li>
-            <li>Can be managed through Google Play Store settings</li>
-            <li>Provide benefits only while the subscription is active</li>
-        </ul>
-        
-        <h3>5.3 Refunds</h3>
-        <p>All purchases are processed through Google Play. Refund requests must be submitted through Google Play according to their refund policies. We do not directly process refunds.</p>
-        
-        <div class="warning-box">
-            <p><strong>Important:</strong> All sales are final. Virtual items have no real-world value. Please review purchases carefully before confirming.</p>
-        </div>
-
-        <h2>6. Acceptable Use</h2>
-        <p>You agree NOT to:</p>
-        <ul>
-            <li>Modify, hack, or reverse engineer the Game</li>
-            <li>Use cheats, exploits, automation software, or any unauthorized third-party tools</li>
-            <li>Attempt to gain unauthorized access to Game systems or other users' data</li>
-            <li>Exploit bugs or glitches - please report them to us instead</li>
-            <li>Use the Game for any illegal purpose</li>
-            <li>Interfere with other users' enjoyment of the Game</li>
-        </ul>
-
-        <h2>7. Intellectual Property</h2>
-        <p>All content in the Game including but not limited to graphics, music, sound effects, text, and code is owned by us or our licensors and is protected by copyright and other intellectual property laws. You may not:</p>
-        <ul>
-            <li>Copy, modify, or distribute Game content</li>
-            <li>Use Game content for commercial purposes</li>
-            <li>Create derivative works based on the Game</li>
-            <li>Remove or alter any copyright notices</li>
-        </ul>
-
-        <h2>8. Advertisements</h2>
-        <p>The Game displays advertisements through Google AdMob. By using the Game, you acknowledge that:</p>
-        <ul>
-            <li>Ads are necessary to support free gameplay</li>
-            <li>Ad content is provided by third parties and we do not control it</li>
-            <li>You can watch optional rewarded ads for in-game bonuses</li>
-            <li>Ad personalization can be managed through your device settings</li>
-        </ul>
-
-        <h2>9. Disclaimers</h2>
-        <h3>9.1 "As Is" Basis</h3>
-        <p>The Game is provided "as is" without warranties of any kind. We do not guarantee that the Game will be uninterrupted, error-free, or free of harmful components.</p>
-        
-        <h3>9.2 Game Changes</h3>
-        <p>We reserve the right to:</p>
-        <ul>
-            <li>Modify, update, or discontinue any Game features</li>
-            <li>Adjust game balance, including virtual item values</li>
-            <li>Add or remove content at any time</li>
-            <li>Terminate access for users who violate these Terms</li>
-        </ul>
-
-        <h2>10. Limitation of Liability</h2>
-        <p>To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Game, including but not limited to:</p>
-        <ul>
-            <li>Loss of game progress or data</li>
-            <li>Inability to access the Game</li>
-            <li>Unauthorized access to your data</li>
-            <li>Any issues with in-app purchases</li>
-        </ul>
-
-        <h2>11. Indemnification</h2>
-        <p>You agree to indemnify and hold us harmless from any claims, damages, or expenses arising from your violation of these Terms or misuse of the Game.</p>
-
-        <h2>12. Governing Law</h2>
-        <p>These Terms shall be governed by and construed in accordance with applicable laws. Any disputes shall be resolved through binding arbitration or in the courts of competent jurisdiction.</p>
-
-        <h2>13. Changes to Terms</h2>
-        <p>We may update these Terms from time to time. Continued use of the Game after changes constitutes acceptance of the new Terms. We encourage you to review these Terms periodically.</p>
-
-        <h2>14. Severability</h2>
-        <p>If any provision of these Terms is found to be unenforceable, the remaining provisions will continue in full force and effect.</p>
-
-        <div class="contact-section">
-            <h2>15. Contact Us</h2>
-            <p>If you have any questions about these Terms of Service, please contact us at:</p>
-            <p style="margin-top: 15px; font-size: 1.1em;">
-                <strong>Email:</strong> <a href="mailto:quantumascentlabs@gmail.com">quantumascentlabs@gmail.com</a>
-            </p>
-        </div>
-
-        <div class="footer">
-            <p>&copy; 2025 Quantum Ascent Labs. All rights reserved.</p>
-            <p style="margin-top: 10px;">
-                <a href="privacy-policy.html">Privacy Policy</a>
-            </p>
-        </div>
-    </div>
+<main>
+<header>
+<a class="brand" href="index.html"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="none">
+<circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.7"/>
+<ellipse cx="20" cy="20" rx="20" ry="6" transform="rotate(-34 20 20)" stroke="currentColor" stroke-width="1.6"/>
+<circle cx="31" cy="7" r="3.2" fill="#ffca78"/></svg>Ascendant Epochs</a>
+<h1>Terms of service</h1>
+<small>Quantum Ascent Labs · Updated 29 December 2026</small>
+</header>
+<p>Quantum Ascent Labs (“we”, “us”) operates Ascendant Epochs, formerly Kardashev Ascension. These terms cover the game and its online services. By playing, you agree to these terms. If you disagree, please do not play.</p>
+<aside><strong>Before you play</strong><p>Core play is free. Purchases and rewarded ads are optional. Cloud backups are manual. Cosmic Membership renews monthly until cancelled. Your <a href="#rights">consumer rights</a> apply to purchases.</p></aside>
+<h2>1. Who can play</h2>
+<p>You must be at least 13. If you are under 18, ask a parent or legal guardian to review and agree to these terms before you play and get permission before making purchases.</p>
+<h2>2. Local saves, guest profiles and Cloud Save</h2>
+<p>You can play without linking a sign-in account. The game saves progress on your device and may automatically create a Firebase guest identity and a separate player ID. Some statistics sync with online services even when you have never used Cloud Save.</p>
+<p>To back up a campaign, link a supported Google or Apple account and choose <strong>Back up device</strong> in <strong>Compare saves</strong>. This replaces the cloud copy. <strong>Restore cloud</strong> replaces local progress with the backup. Saves do not merge. A guest ID alone cannot recover a campaign.</p>
+<p>Check the backup before switching devices, clearing data or uninstalling. You could lose progress since the last successful backup. Keep access to your linked account secure. See <a href="support.html#saves">backup and recovery instructions</a>.</p>
+<h2>3. Online play and privacy</h2>
+<p>Leaderboards, tournaments, friends and co-operative features can show other players your display name, profile, ranking and progress. Choose a name that protects your privacy and respects other players.</p>
+<p>Google AdMob provides optional rewarded ads. Ad services may process data before you watch an ad. The <a href="privacy-policy.html">privacy policy</a> describes game data, advertising, analytics, diagnostics, service providers, retention and your choices.</p>
+<h2>4. Purchases and virtual items</h2>
+<p>Apple’s App Store or Google Play processes purchases. Review the item, local price and billing terms in the store before confirming. Dark Matter and other virtual items are for use in the game. You cannot sell them or redeem them with us for cash. This does not limit your right to a remedy for a faulty purchase.</p>
+<p>Use <strong>Settings → Restore Purchases</strong> with the original store account for eligible non-consumables and active subscriptions. This does not reissue consumable packs or transfer purchases between stores. Contact <a href="support.html#purchases">support for missing purchases</a> if you paid for something you did not receive.</p>
+<h2>5. Cosmic Membership</h2>
+<p>Where offered, Cosmic Membership is an optional monthly subscription. It provides ongoing benefits such as longer offline earnings while active. Check the offer and store confirmation for the current benefits, price and billing date. The store bills your account at confirmation and renews the subscription each month unless you cancel before renewal.</p>
+<p>Manage or cancel through <a href="https://support.apple.com/en-au/118428">Apple subscriptions</a> or <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a> using the account that paid. Apple may charge you in the 24 hours before the period ends, so cancel at least 24 hours in advance. On Google Play, cancel before the renewal date. Access normally continues until the paid period ends. See <a href="support.html#membership">cancellation steps</a>.</p>
+<p>Deleting an account, uninstalling the game or signing out does not stop subscription charges. Cancellation alone does not request a refund.</p>
+<h2 id="rights">6. Consumer rights and refunds</h2>
+<p><strong>Nothing in these terms excludes, restricts or modifies rights, guarantees or remedies that the law does not allow us to limit.</strong> This includes the Australian Consumer Law where it applies.</p>
+<p>For example, Australian consumers are entitled to goods of acceptable quality and services provided with due care and skill. Depending on the problem and its seriousness, you may be entitled to a repair, replacement, refund, cancellation or compensation for reasonably foreseeable loss or damage.</p>
+<p>Contact us at <a href="mailto:quantumascentlabs@gmail.com">quantumascentlabs@gmail.com</a> about a problem. You can also use <a href="https://support.apple.com/en-au/118223">Apple refund requests</a> or <a href="https://support.google.com/googleplay/answer/2479637">Google Play refunds</a>. Store procedures and time limits do not override statutory rights.</p>
+<h2>7. Account and data deletion</h2>
+<p><a href="account-deletion.html">Request deletion of your account or specific data</a>, including as a guest or without access to the app. We may need to verify ownership. Full deletion can remove progress and access to benefits. Check any subscription before deleting your account.</p>
+<p>Resetting progress, signing out or uninstalling does not delete online records. Removing online records does not clear every local save. The deletion page explains what we remove, what we may retain and why.</p>
+<h2>8. Fair play and access</h2>
+<p>Do not cheat, automate gameplay without permission, exploit bugs, interfere with services, access someone else’s data without permission, impersonate or harass others, or use the game unlawfully. Report problems to support.</p>
+<p>We may restrict an affected feature or account where reasonably necessary to address serious or repeated breaches, fraud or a security risk. Where practicable, we will explain the reason and give you an opportunity to respond. Contact support to ask us to review a restriction.</p>
+<h2>9. Game content and licence</h2>
+<p>We or our licensors own the game’s code, text, art, music and other content. We grant you a personal, non-exclusive licence to play for non-commercial purposes under these terms and the applicable store licence. Unless permitted by law or by the relevant rights holder, do not copy, redistribute, modify, reverse engineer or commercially exploit the game or remove ownership notices.</p>
+<p>For App Store downloads, the licence shown by Apple applies. Where no custom licence applies, see <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard end user licence agreement</a>.</p>
+<h2>10. Updates and availability</h2>
+<p>Maintenance, network issues and updates can interrupt online features. We may make reasonable changes to keep the game secure, fix faults, balance gameplay or comply with the law. We will give reasonable advance notice where practicable if a change materially affects paid benefits. You can cancel renewal and seek any remedy available by law.</p>
+<p>We will post revised terms here with an updated date and give reasonable notice of material changes before they take effect. We will seek agreement where required by law. Changes do not remove rights you have already acquired.</p>
+<h2>11. Questions and disputes</h2>
+<p>For help or a complaint, email Quantum Ascent Labs at <a href="mailto:quantumascentlabs@gmail.com">quantumascentlabs@gmail.com</a>. You may also take a matter to a regulator, tribunal or court with jurisdiction. These terms preserve mandatory protections where you live. If a term is unenforceable, the rest continues to the extent permitted by law.</p>
+<footer>
+<nav aria-label="Other pages"><a href="index.html">Home</a><a href="support.html">Support</a><a href="account-deletion.html">Account deletion</a><a href="privacy-policy.html">Privacy policy</a></nav>
+<p>© 2026 Quantum Ascent Labs</p>
+</footer>
+</main>
 </body>
 </html>
